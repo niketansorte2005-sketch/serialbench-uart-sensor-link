@@ -1,0 +1,26 @@
+{
+  "observations": 17,
+  "duration_ms": 14000,
+  "final_status": "offline",
+  "accepted": 8,
+  "missing": 3,
+  "duplicates": 1,
+  "stale": 2,
+  "invalid": 2,
+  "resets": 1,
+  "status_observations": {
+    "waiting": 1,
+    "degraded": 9,
+    "healthy": 5,
+    "offline": 2
+  },
+  "events": {
+    "tick": 4,
+    "accepted": 5,
+    "duplicate": 1,
+    "gap": 2,
+    "bad_frame": 2,
+    "stale": 2,
+    "new_boot": 1
+  }
+}
