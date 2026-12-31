@@ -1,10 +1,12 @@
 # SerialBench: UART Sensor Link Lab
 
+[![Tests](https://github.com/niketansorte2005-sketch/serialbench-uart-sensor-link/actions/workflows/ci.yml/badge.svg)](https://github.com/niketansorte2005-sketch/serialbench-uart-sensor-link/actions/workflows/ci.yml)
+
 A small embedded communication system for a common instrumentation problem: a sensor node keeps transmitting readings, but the receiver must not mistake corrupted, duplicated or old data for current measurements. SerialBench provides the sender and receiver firmware, a portable C++ protocol library and a host-side fault-injection lab.
 
 ![State trace from the reproducible synthetic fault-injection demo](docs/demo/timeline.svg)
 
-The chart shows 17 logged observations from a deliberately interrupted 14-second simulated link. A delayed reading turns the receiver amber, a silent link turns it red, and valid readings restore green. Corrupted and duplicate packets do not overwrite the last accepted sensor value. [CSV trace](docs/demo/trace.csv) · [HTML report source](docs/demo/report.html) · [Test workflow](.github/workflows/ci.yml).
+The chart shows 17 logged observations from a deliberately interrupted 14-second simulated link. A delayed reading turns the receiver amber, a silent link turns it red, and valid readings restore green. Corrupted and duplicate packets do not overwrite the last accepted sensor value. [CSV trace](docs/demo/trace.csv) · [HTML report source](docs/demo/report.html) · [Passed host CI run](https://github.com/niketansorte2005-sketch/serialbench-uart-sensor-link/actions/runs/52887413283).
 
 ## System architecture
 
